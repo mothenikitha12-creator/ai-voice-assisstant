@@ -4,7 +4,7 @@ import speech_recognition as sr
 from gtts import gTTS
 import tempfile
 
-client=genai.Client(api_key=" ")
+client=genai.Client(api_key="Gemini_API")
 
 #Speech to Text
 def speech_to_text(audio):
